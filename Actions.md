@@ -126,8 +126,8 @@ Output:
 ***
 
 ## Blue specific Actions
-### Grohe Smarthome: Set Snooze
-Start a snooze for Sense
+### Grohe Smarthome: Tap Water
+Dispense some amount of water 
 ```bash
 Input:
 * Target(s)
