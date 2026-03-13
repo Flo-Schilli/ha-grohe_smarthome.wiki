@@ -39,3 +39,11 @@ If everything went well, you get a list of all your found devices, and you can a
 [[images/found_devices.png|Found devices can be added to areas]]
 
 When you've clicked on finish the devices are added to home assistant and can be managed via UI.
+
+### Step 3: Options
+You can change several options in the integration's settings, like setting a custom polling interval.
+
+The polling interval is set to 900s by default, but for some users a polling interval of up to 300s is working.
+If you set the polling interval to less than 900s, make sure that you have no other service contacting the Grohe API.
+Using the Grohe mobile applications in addition to this integration could also lead to rate-limiting and temporary suspension of your account.
+ **Changing the polling interval is at your own risk.**
